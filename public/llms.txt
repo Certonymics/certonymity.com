@@ -33,7 +33,6 @@ Beyond c.Email, Certonymity's main product is cDot (https://cdot.world/), the ap
 - [Home](https://certonymity.com/): who Certonymity is, cDot, and the early-access waiting list.
 - [About](https://certonymity.com/about/): Certonymity's mission, cDot and team.
 - [Contact](https://certonymity.com/contact/): email address, registered company details and the privacy notice for this site (https://certonymity.com/contact/#privacy).
-- [c.Email data deletion](https://certonymity.com/cemail-data-deletion): how to request deletion of app data.
 
 ## Related sites (each publishes its own llms.txt)
 

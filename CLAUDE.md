@@ -1,6 +1,6 @@
 # certonymity.com
 
-Static site (no build step), published from `public/` on Netlify. Pages: `/`, `/about/`, `/contact/` and `/cemail-data-deletion`. The Netlify site is `cemail` (id in `.netlify/state.json`, gitignored). It is not linked to GitHub, so deploys are manual and only when asked: `npx netlify-cli deploy --prod --dir=public`, run from the repo root.
+Static site (no build step), published from `public/` on Netlify. Pages: `/`, `/about/` and `/contact/`. The data deletion page moved to `https://cdot.world/cdot-data-deletion/`, and `/cemail-data-deletion` is redirected there in `public/_redirects` so that existing links keep working. The Netlify site is `cemail` (id in `.netlify/state.json`, gitignored). It is not linked to GitHub, so deploys are manual and only when asked: `npx netlify-cli deploy --prod --dir=public`, run from the repo root.
 
 ## Rule: keep SEO / GEO metadata in sync with the content
 
