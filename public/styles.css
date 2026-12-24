@@ -96,29 +96,6 @@ body.home .content {
     align-items: center;
 }
 
-/* ─── Legal pages layout ─────────────────────────────── */
-
-body.legal {
-    background: radial-gradient(90vw 70vw at 85% 0%, var(--bg-1) 0%, var(--bg-0) 60%) fixed;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    padding: 60px 24px 80px;
-}
-
-body.legal .container {
-    width: 100%;
-    max-width: 800px;
-    margin: 0 auto;
-    flex: 1;
-}
-
-body.legal .content {
-    display: flex;
-    flex-direction: column;
-}
-
 /* ─── Keyboard focus ─────────────────────────────────── */
 
 a:focus-visible,
@@ -426,68 +403,6 @@ body.about .slogan {
     text-align: center;
 }
 
-/* ─── Legal page content ─────────────────────────────── */
-
-.page-content {
-    text-align: left;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.page-content h1 {
-    font-family: 'Darker Grotesque', sans-serif;
-    font-size: clamp(34px, 5vw, 48px);
-    font-weight: 600;
-    margin-bottom: 24px;
-    color: var(--ink);
-    letter-spacing: -0.01em;
-    line-height: 1.1;
-}
-
-.page-content h2 {
-    font-family: 'Darker Grotesque', sans-serif;
-    font-size: clamp(20px, 2.5vw, 26px);
-    font-weight: 600;
-    margin-top: 36px;
-    margin-bottom: 12px;
-    color: var(--ink);
-    letter-spacing: -0.01em;
-}
-
-.page-content p {
-    font-size: clamp(15px, 2vw, 17px);
-    line-height: 1.7;
-    margin-bottom: 16px;
-    color: var(--ink-dim);
-}
-
-.page-content ul {
-    margin: 0 0 16px 20px;
-}
-
-.page-content ul li {
-    font-size: clamp(15px, 2vw, 17px);
-    line-height: 1.7;
-    margin-bottom: 6px;
-    color: var(--ink-dim);
-}
-
-.page-content a {
-    color: var(--blue);
-    text-decoration: none;
-}
-
-.page-content a:hover {
-    color: var(--cyan);
-    text-decoration: underline;
-}
-
-.last-updated {
-    font-size: 13px !important;
-    color: var(--ink-faint) !important;
-    margin-top: 48px;
-}
-
 /* ─── Footer ─────────────────────────────────────────── */
 
 .footer {
@@ -546,10 +461,6 @@ body.about .slogan {
     body.home {
         align-items: flex-start;
         padding: 64px 20px 128px;
-    }
-
-    body.legal {
-        padding: 40px 20px 110px;
     }
 
     body.home::before {

@@ -1,5 +1,7 @@
 /.well-known/*  /well-known/:splat  200
-/cemail-data-deletion  /cemail-data-deletion.html  200
+/cemail-data-deletion       https://cdot.world/cdot-data-deletion/  301
+/cemail-data-deletion.html  https://cdot.world/cdot-data-deletion/  301
+/cemail-data/deletion       https://cdot.world/cdot-data-deletion/  301
 /terms          /                    301
 /terms/         /                    301
 /privacy        https://c.email/privacy-policy  301
